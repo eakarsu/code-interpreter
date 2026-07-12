@@ -1,0 +1,30 @@
+{
+  "id": "code-interpreter",
+  "title": "Code Interpreter App",
+  "industry": "AI/ML Platforms & Dev Tools",
+  "industryId": "ai-ml-platforms-dev-tools",
+  "specialization": "Code Interpreter",
+  "sourcePlatformGroup": "developer-productivity-platform",
+  "sources": [
+    "AIChatbotBuilder",
+    "AICodeInterpreter",
+    "AIWorkflowCapture",
+    "ai-operating-system-for-companies"
+  ],
+  "featureCount": 227,
+  "candidateFeatureCount": 374,
+  "eliminatedSimilarFeatures": 147,
+  "evidenceCount": 552,
+  "aiPageCount": 14,
+  "sourceAIPageCount": 14,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 3,
+    "seededTables": 57,
+    "seededRows": 900
+  },
+  "visibleFeatureCount": 69,
+  "featureVisibilityMode": "seeded-or-ai"
+}
