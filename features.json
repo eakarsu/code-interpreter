@@ -141,11 +141,42 @@
   {
     "name": "AI Action Classifier",
     "canonicalKey": "action ai classifier",
-    "aliases": [
-      "AI Action Classifier Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/action-classifier"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIActionClassifierPage.js",
+        "route": "/ai/action-classifier",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:24",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Action Classifier Page",
+    "canonicalKey": "action ai classifier",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -159,13 +190,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:24",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/pages/AIActionClassifierPage.js",
@@ -177,15 +201,13 @@
   {
     "name": "AI Analyze Capture",
     "canonicalKey": "ai analyze capture",
-    "aliases": [
-      "AI Capture Analyze Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
-      "page"
+      "ai-page",
+      "navigation"
     ],
     "routes": [
-      "/AICaptureAnalyzePage"
+      "/ai/capture-analyze"
     ],
     "sourceProjects": [
       "AIWorkflowCapture"
@@ -195,17 +217,17 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AICaptureAnalyzePage.js",
+        "route": "/ai/capture-analyze",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/components/Sidebar.js:15",
         "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/pages/AICaptureAnalyzePage.js",
-        "route": "/AICaptureAnalyzePage",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -237,13 +259,70 @@
     ]
   },
   {
+    "name": "AI Automation Script Generator",
+    "canonicalKey": "ai automation generator script",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/automation-script-gen"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIAutomationScriptGenPage.js",
+        "route": "/ai/automation-script-gen",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "AI Branch Detector",
     "canonicalKey": "ai branch detector",
-    "aliases": [
-      "AI Branch Detector Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/branch-detector"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIBranchDetectorPage.js",
+        "route": "/ai/branch-detector",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:20",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Branch Detector Page",
+    "canonicalKey": "ai branch detector",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -257,17 +336,36 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:20",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/pages/AIBranchDetectorPage.js",
         "route": "/AIBranchDetectorPage",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Capture Analyze Page",
+    "canonicalKey": "ai analyze capture",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AICaptureAnalyzePage"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AICaptureAnalyzePage.js",
+        "route": "/AICaptureAnalyzePage",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -289,14 +387,12 @@
       "ai-chat"
     ],
     "sourceProjects": [
-      "AIAutomateinternational",
       "AIChatbotBuilder",
       "AICodeInterpreter",
       "AIRAGPlatform",
       "AiDataAnalyst"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/automateinternational",
       "ai-ml-platforms-dev-tools/code-interpreter",
       "ai-ml-platforms-dev-tools/rag-platform",
       "ai-ml-platforms-dev-tools/synthetic-data-generator"
@@ -385,13 +481,6 @@
         "path": "frontend/src/pages/Dashboard.jsx:111",
         "route": "/ai-chat",
         "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIAutomateinternational",
-        "path": "frontend/src/components/Navbar.jsx:34",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
     ]
   },
@@ -427,6 +516,58 @@
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/pages/AIContinuousImprovementPage.js",
         "route": "/AIContinuousImprovementPage",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Continuous Improvement Detector",
+    "canonicalKey": "ai continuous detector improvement",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/continuous-improvement"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIContinuousImprovementPage.js",
+        "route": "/ai/continuous-improvement",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Corpus Wide Workflow Dedup",
+    "canonicalKey": "ai corpus dedup wide workflow",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/dedup-workflows"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIDedupWorkflowsPage.js",
+        "route": "/ai/dedup-workflows",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -504,13 +645,70 @@
     ]
   },
   {
+    "name": "AI Demo To Sop Generator",
+    "canonicalKey": "ai demo generator sop to",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/demo-to-sop"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIDemoToSopPage.js",
+        "route": "/ai/demo-to-sop",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "AI Exception Resolver",
     "canonicalKey": "ai exception resolver",
-    "aliases": [
-      "AI Exception Resolver Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/exception-resolver"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIExceptionResolverPage.js",
+        "route": "/ai/exception-resolver",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:21",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Exception Resolver Page",
+    "canonicalKey": "ai exception resolver",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -524,13 +722,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:21",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/pages/AIExceptionResolverPage.js",
@@ -542,11 +733,42 @@
   {
     "name": "AI Gap Filler",
     "canonicalKey": "ai filler gap",
-    "aliases": [
-      "AI Gap Filler Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/gap-filler"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIGapFillerPage.js",
+        "route": "/ai/gap-filler",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:26",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Gap Filler Page",
+    "canonicalKey": "ai filler gap",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -559,13 +781,6 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:26",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
@@ -580,9 +795,12 @@
     "canonicalKey": "ai generate plan replay",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/replay-plan"
+    ],
     "sourceProjects": [
       "AIWorkflowCapture"
     ],
@@ -591,9 +809,50 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIReplayPlanPage.js",
+        "route": "/ai/replay-plan",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
         "kind": "navigation",
         "sourceProject": "AIWorkflowCapture",
         "path": "frontend/src/components/Sidebar.js:16",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Intent Classifier",
+    "canonicalKey": "ai classifier intent",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/intent-classifier"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIIntentClassifierPage.js",
+        "route": "/ai/intent-classifier",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:18",
         "route": "",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
@@ -636,13 +895,70 @@
     ]
   },
   {
+    "name": "AI Narrate Step Copilot",
+    "canonicalKey": "ai copilot narrate step",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/narrate-step"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AINarrateStepPage.js",
+        "route": "/ai/narrate-step",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "AI Parameter Suggester",
     "canonicalKey": "ai parameter suggester",
-    "aliases": [
-      "AI Parameter Suggester Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/parameter-suggester"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIParameterSuggesterPage.js",
+        "route": "/ai/parameter-suggester",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:19",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Parameter Suggester Page",
+    "canonicalKey": "ai parameter suggester",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -655,13 +971,6 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:19",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
@@ -875,9 +1184,12 @@
     "canonicalKey": "ai failed heal self step",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/self-heal"
+    ],
     "sourceProjects": [
       "AIWorkflowCapture"
     ],
@@ -885,6 +1197,13 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AISelfHealPage.js",
+        "route": "/ai/self-heal",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIWorkflowCapture",
@@ -956,11 +1275,42 @@
   {
     "name": "AI Workflow Merger",
     "canonicalKey": "ai merger workflow",
-    "aliases": [
-      "AI Workflow Merger Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/workflow-merger"
+    ],
+    "sourceProjects": [
+      "AIWorkflowCapture"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/pages/AIWorkflowMergerPage.js",
+        "route": "/ai/workflow-merger",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "frontend/src/components/Sidebar.js:22",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "AI Workflow Merger Page",
+    "canonicalKey": "ai merger workflow",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -973,13 +1323,6 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIWorkflowCapture",
-        "path": "frontend/src/components/Sidebar.js:22",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
       {
         "kind": "page",
         "sourceProject": "AIWorkflowCapture",
@@ -1072,9 +1415,11 @@
     "canonicalKey": "analyze data",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=analyze-data",
       "/analyze-data"
     ],
     "sourceProjects": [
@@ -1084,6 +1429,13 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:45",
+        "route": "/ai-chat?tool=analyze-data",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
@@ -2337,6 +2689,32 @@
     ]
   },
   {
+    "name": "Clone Detector",
+    "canonicalKey": "clone detector",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=clone-detect"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:52",
+        "route": "/ai-advanced?tool=clone-detect",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "Closed Loop Tickets Page",
     "canonicalKey": "closed loop ticket",
     "aliases": [],
@@ -2384,6 +2762,32 @@
         "sourceProject": "AICodeInterpreter",
         "path": "backend/routes/aiAdvanced.js:330",
         "route": "/collab-review",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "Collaborative Review",
+    "canonicalKey": "collaborative review",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=collab-review"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:82",
+        "route": "/ai-advanced?tool=collab-review",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -2674,33 +3078,33 @@
     "canonicalKey": "convert",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=convert",
       "/convert"
     ],
     "sourceProjects": [
-      "AIAutomateinternational",
       "AICodeInterpreter"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/automateinternational",
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:51",
+        "route": "/ai-chat?tool=convert",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
         "path": "backend/routes/ai.js:174",
         "route": "/convert",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAutomateinternational",
-        "path": "backend/routes/currencies.js:6",
-        "route": "/convert",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
     ]
   },
@@ -3081,9 +3485,11 @@
     "canonicalKey": "debug",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=debug",
       "/debug"
     ],
     "sourceProjects": [
@@ -3093,6 +3499,13 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:27",
+        "route": "/ai-chat?tool=debug",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
@@ -3339,27 +3752,6 @@
       {
         "kind": "page",
         "sourceProject": "AIFineTuningPlatform",
-        "path": "frontend/src/App.jsx:91",
-        "route": "/deployments",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFineTuningPlatform",
-        "path": "frontend/src/components/Layout.jsx:38",
-        "route": "/deployments",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFineTuningPlatform",
-        "path": "frontend/src/pages/GlobalSearchPage.jsx:11",
-        "route": "/deployments",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIFineTuningPlatform",
         "path": "frontend/src/pages/DeploymentsPage.jsx",
         "route": "/DeploymentsPage",
         "originApp": "ai-ml-platforms-dev-tools/rag-platform"
@@ -3388,6 +3780,32 @@
         "sourceProject": "AICodeInterpreter",
         "path": "backend/routes/aiAdvanced.js:298",
         "route": "/docs-refresh",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "Docs Refresher",
+    "canonicalKey": "docs refresher",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=docs-refresh"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:69",
+        "route": "/ai-advanced?tool=docs-refresh",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -3865,6 +4283,41 @@
     ]
   },
   {
+    "name": "Execute",
+    "canonicalKey": "execute",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-chat?tool=execute",
+      "/execute"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:8",
+        "route": "/ai-chat?tool=execute",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/ai.js:53",
+        "route": "/execute",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "Execution Policy",
     "canonicalKey": "execution policy",
     "aliases": [],
@@ -3928,34 +4381,33 @@
     "canonicalKey": "explain",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
-      "/ai/explain",
+      "/ai-chat?tool=explain",
       "/explain"
     ],
     "sourceProjects": [
-      "AICodeInterpreter",
-      "AIobservability"
+      "AICodeInterpreter"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/assistant",
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:33",
+        "route": "/ai-chat?tool=explain",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
         "path": "backend/routes/ai.js:121",
         "route": "/explain",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIobservability",
-        "path": "backend/app/api/v1/authoritative.py:22",
-        "route": "/ai/explain",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
       }
     ]
   },
@@ -4534,6 +4986,56 @@
         "sourceProject": "ai-operating-system-for-companies",
         "path": "frontend/src/pages/GapTranscripts.tsx",
         "route": "/GapTranscripts",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "Generate",
+    "canonicalKey": "generate",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-chat?tool=generate",
+      "/generate"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter",
+      "ai-operating-system-for-companies"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:20",
+        "route": "/ai-chat?tool=generate",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/ai.js:91",
+        "route": "/generate",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/visualizations.js:64",
+        "route": "/generate",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-operating-system-for-companies",
+        "path": "backend/routes/gap-ai-spec-generator.js:52",
+        "route": "/generate",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
@@ -5145,6 +5647,78 @@
         "path": "frontend/src/pages/KbRelevance.jsx",
         "route": "/KbRelevance",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "Knowledge Base",
+    "canonicalKey": "base knowledge",
+    "aliases": [],
+    "kinds": [
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/KnowledgeBase",
+      "/knowledge-base"
+    ],
+    "sourceProjects": [
+      "AIChatbotBuilder",
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "frontend/src/components/Sidebar.jsx:18",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "frontend/src/App.jsx:82",
+        "route": "/knowledge-base",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "frontend/src/components/Sidebar.jsx:18",
+        "route": "/knowledge-base",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "frontend/src/pages/Dashboard.jsx:8",
+        "route": "/knowledge-base",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIChatbotBuilder",
+        "path": "frontend/src/pages/KnowledgeBase.jsx",
+        "route": "/KnowledgeBase",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "luranAI",
+        "path": "src/components/layout/Sidebar.tsx:124",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/knowledge-base/page.tsx",
+        "route": "/knowledge-base",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
   },
@@ -6555,6 +7129,32 @@
     ]
   },
   {
+    "name": "Performance Profiler",
+    "canonicalKey": "performance profiler",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=performance-profile"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:37",
+        "route": "/ai-advanced?tool=performance-profile",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
     "name": "Permission Scopes",
     "canonicalKey": "permission scope",
     "aliases": [
@@ -7381,9 +7981,11 @@
     "canonicalKey": "refactor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-chat?tool=refactor",
       "/refactor"
     ],
     "sourceProjects": [
@@ -7393,6 +7995,13 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIChatPage.js:39",
+        "route": "/ai-chat?tool=refactor",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
@@ -7578,78 +8187,35 @@
     ]
   },
   {
-    "name": "Review Diff",
-    "canonicalKey": "diff review",
+    "name": "Review",
+    "canonicalKey": "review",
     "aliases": [],
     "kinds": [
-      "api"
+      "ai-page",
+      "api",
+      "page"
     ],
     "routes": [
-      "/review-diff"
+      "/ai-chat?tool=review",
+      "/listings/:id/reviews",
+      "/policies/:id/review",
+      "/review",
+      "/reviews"
     ],
     "sourceProjects": [
-      "AICodeInterpreter"
+      "AICodeInterpreter",
+      "AIWorkflowCapture"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
       {
-        "kind": "api",
+        "kind": "ai-page",
         "sourceProject": "AICodeInterpreter",
-        "path": "backend/routes/aiAdvanced.js:146",
-        "route": "/review-diff",
+        "path": "frontend/src/pages/AIChatPage.js:14",
+        "route": "/ai-chat?tool=review",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      }
-    ]
-  },
-  {
-    "name": "Reviews",
-    "canonicalKey": "review",
-    "aliases": [
-      "Review",
-      "Review Page"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/:id/review",
-      "/ai-artifacts/:id/review",
-      "/collaborative/review",
-      "/documents/[id]/review",
-      "/documents/id/review-page",
-      "/listings/:id/reviews",
-      "/policies/:id/review",
-      "/review",
-      "/reviews",
-      "/workspaces/:workspaceId/creatives/:creativeId/review"
-    ],
-    "sourceProjects": [
-      "AIBrowserExtensionPlatform",
-      "AICodeInterpreter",
-      "AIDynamiclocationaware",
-      "AIWorkflowCapture",
-      "document_management",
-      "dynamic-software-interfaces",
-      "mcpServer"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/dynamiclocationaware",
-      "ai-ml-platforms-dev-tools/mcp-server",
-      "ai-ml-platforms-dev-tools/product-management-copilot",
-      "ai-ml-platforms-dev-tools/software-for-agents-merged"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/permissionRiskReview.js:16",
-        "route": "/review",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
       },
       {
         "kind": "api",
@@ -7685,55 +8251,41 @@
         "path": "backend/routes/marketplace.js:86",
         "route": "/listings/:id/reviews",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      }
+    ]
+  },
+  {
+    "name": "Review Diff",
+    "canonicalKey": "diff review",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-advanced?tool=review-diff",
+      "/review-diff"
+    ],
+    "sourceProjects": [
+      "AICodeInterpreter"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:25",
+        "route": "/ai-advanced?tool=review-diff",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
         "kind": "api",
-        "sourceProject": "document_management",
-        "path": "backend/src/routes/governed-workflow.ts:65",
-        "route": "/ai-artifacts/:id/review",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "document_management",
-        "path": "backend/src/routes/publishing.ts:231",
-        "route": "/collaborative/review",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "document_management",
-        "path": "frontend/src/app/documents/[id]/review/page.tsx",
-        "route": "/documents/[id]/review",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "document_management",
-        "path": "lost/backup-20251015-153946/frontend/app/documents/id/review-page.tsx",
-        "route": "/documents/id/review-page",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "dynamic-software-interfaces",
-        "path": "backend/routes/jobs.js:48",
-        "route": "/:id/review",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDynamiclocationaware",
-        "path": "server/routes/governedDelivery.js:13",
-        "route": "/workspaces/:workspaceId/creatives/:creativeId/review",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "mcpServer",
-        "path": "backend/routes/toolBlastRadius.js:4",
-        "route": "/review",
-        "originApp": "ai-ml-platforms-dev-tools/mcp-server"
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/aiAdvanced.js:146",
+        "route": "/review-diff",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       }
     ]
   },
@@ -7897,9 +8449,11 @@
     "canonicalKey": "execute sandbox",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=sandbox-execute",
       "/sandbox-execute"
     ],
     "sourceProjects": [
@@ -7909,6 +8463,13 @@
       "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AICodeInterpreter",
+        "path": "frontend/src/pages/AIAdvancedPage.js:10",
+        "route": "/ai-advanced?tool=sandbox-execute",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "AICodeInterpreter",
@@ -9177,7 +9738,6 @@
     "canonicalKey": "data training",
     "aliases": [],
     "kinds": [
-      "model",
       "navigation",
       "page"
     ],
@@ -9186,12 +9746,10 @@
       "/training-data"
     ],
     "sourceProjects": [
-      "AIChatbotBuilder",
-      "AIDigitalTwinPlatform"
+      "AIChatbotBuilder"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/rag-platform"
+      "ai-ml-platforms-dev-tools/code-interpreter"
     ],
     "evidence": [
       {
@@ -9228,27 +9786,6 @@
         "path": "frontend/src/pages/TrainingData.jsx",
         "route": "/TrainingData",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "AIDigitalTwinPlatform",
-        "path": "server/models/TrainingData.js",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIDigitalTwinPlatform",
-        "path": "client/src/components/Sidebar.jsx:21",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDigitalTwinPlatform",
-        "path": "client/src/pages/TrainingData.jsx",
-        "route": "/TrainingData",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },

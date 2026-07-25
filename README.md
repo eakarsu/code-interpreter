@@ -3,7 +3,7 @@
 Industry: **AI/ML Platforms & Dev Tools**  
 Specialization: **Code Interpreter**
 
-This standalone application consolidates source-backed capabilities into 236 optimized features, including 56 visible data-backed or AI-enabled views. Its public demo SQLite database contains 578 sanitized source rows across 37 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 256 optimized features, including 72 visible data-backed or AI-enabled views. Its public demo SQLite database contains 578 sanitized source rows across 37 imported tables and 120 operational workflow records.
 
 ## Run locally
 
